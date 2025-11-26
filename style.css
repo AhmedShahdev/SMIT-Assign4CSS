@@ -1,0 +1,72 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #1f2739;
+
+}
+#tableheading, #responsiveheading{
+    display: inline;
+}
+
+
+#tableheading{
+    color: powderblue;
+    font-weight: lighter;
+}
+
+#responsiveheading{
+    color: yellow;
+    font-weight: lighter;
+}
+
+#headbox{
+    margin: 5% 0% 2% 0%;
+}
+
+#slogan{
+    margin: 1% 0% 5% 0%;
+    color: rgb(232, 96, 119);
+}
+table{  
+    color: #777886;
+    width: 50rem;
+    margin: auto;
+    border: 0.1px solid #252d3f;
+    height: 20rem;
+    text-align: left;
+}
+
+
+th{
+    color: #184863;
+    background-color: #1f2739;
+}
+
+.Socials{
+    color: #d75d71;
+}
+
+tr{
+      background-color: #2c3446
+}
+
+th,td{
+    padding-left: 3%;
+}
+#firsttr{
+    background-color: #464a52;
+}
+
+.maintr{
+    background-color: #323c50
+}
+
+
+th:hover, td:hover{
+    background-color: #fff842;
+    transition: 0.5s;
+    transform:scale(1.1)
+}
